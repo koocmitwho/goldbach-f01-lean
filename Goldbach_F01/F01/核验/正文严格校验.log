@@ -1,0 +1,4 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 11160 MiB, free virtual 21584 MiB, mode Check.
+Started lake PID 3732 in the limited process tree.
+'AtgFocusPoor.via_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0, peak committed 9200.1 MiB, duration 27.28 s.

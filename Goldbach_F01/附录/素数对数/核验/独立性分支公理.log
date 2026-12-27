@@ -1,0 +1,9 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13020 MiB, free virtual 27674 MiB, mode Check.
+Started lake PID 49744 in the limited process tree.
+'Conjectures.Goldbach.OaiDec12B13AlgebraicindependentPiPrimelogs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachLocal.LogSpectrum.verified_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.LogSpectrum.all_rational_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.LogSpectrum.exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0, peak committed 9709.2 MiB, duration 20.92 s.

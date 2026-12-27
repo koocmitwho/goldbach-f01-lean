@@ -1,0 +1,4 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13099 MiB, free virtual 27778 MiB, mode Kernel.
+Started lake PID 39972 in the limited process tree.
+replaying GoldbachLocal.LogEndpoint
+Exit 0, peak committed 9588.6 MiB, duration 56.18 s.

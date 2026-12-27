@@ -1,0 +1,20 @@
+{
+  "tag": "focus",
+  "status": "PASS",
+  "modules": 871,
+  "community": 68,
+  "grh": 803,
+  "warnings": 1246,
+  "source_bytes": 38518945,
+  "olean_bytes": 2814322000,
+  "seconds_successful": 37138.97,
+  "current_utc": "2026-12-26T18:57:43.477119+00:00",
+  "checked": [
+    "hash of each source and compiled module",
+    "compiled module size",
+    "registered community source",
+    "unique successful record",
+    "dependency order",
+    "no error or placeholder in accepted logs"
+  ]
+}

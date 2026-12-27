@@ -1,0 +1,390 @@
+{
+  "format": 1,
+  "algorithm": "SHA-256",
+  "files": {
+    "F01/lean/Conjectures/Goldbach/FocusShortPoorCount.lean": {
+      "bytes": 17044,
+      "sha256": "6c1f0eb700ffb931443652161f89263eb989eacbd177bf10c436a6c7122ca239"
+    },
+    "F01/数学证明.md": {
+      "bytes": 5028,
+      "sha256": "5b0903a251e1d680be5652ca65d6d2b1cd6e3c2aa0a440303df0206bbfb61413"
+    },
+    "F01/核验/871份依赖双哈希与顺序.json": {
+      "bytes": 517307,
+      "sha256": "bc60c162e62f9a1c4ece79d42e8f61fcdb33eec9d81cce233d858745c4e13571"
+    },
+    "F01/核验/GmUnsmoothPsiAp额外重放.log": {
+      "bytes": 277,
+      "sha256": "292e4dcfe8bfb976b1396f1f2c4f92729f0043970ffab3a307f41f44fea86f20"
+    },
+    "F01/核验/依赖总核查.log": {
+      "bytes": 509,
+      "sha256": "2dc1b8a7fec8424c90f9059e3f6cbdb9563fb3047218784d84399f41e160c544"
+    },
+    "F01/核验/依赖构建收尾.log": {
+      "bytes": 380,
+      "sha256": "31dd66738bbc8c7db2f4fff074d6c9e60e8a9d99a4727fd6a503ab2161cdbac9"
+    },
+    "F01/核验/依赖清单.json": {
+      "bytes": 39999,
+      "sha256": "30a275e7421e422c77a79771392f33eabd8203145eb3ed62698e3e9ca170c4d3"
+    },
+    "F01/核验/冻结命题.txt": {
+      "bytes": 551,
+      "sha256": "8dfb4e5171db7d8d4a930a5b6615e48db7a73baa70a73cf89d329d256ea6a183"
+    },
+    "F01/核验/原始命题与公理复验.lean.txt": {
+      "bytes": 1163,
+      "sha256": "311afbc8add6445c66956cd68473bfde86cd978fc3e02046cba6fa93d4ad38b0"
+    },
+    "F01/核验/原题编译_公理_内核重放.log": {
+      "bytes": 2559,
+      "sha256": "771f056ba26bc6d4db2b0b9e1e8400ea10be6d028f419e2861c9f9b653eeee14"
+    },
+    "F01/核验/反向校验.json": {
+      "bytes": 1540,
+      "sha256": "d230a0a16404005f405431645d0412e6555cdb72e4f2b0e1daa56160e2d1459f"
+    },
+    "F01/核验/官方CLI离线静态校验.json": {
+      "bytes": 631,
+      "sha256": "7ac2df9324900b88818dbc2cec7796efd3d98650a686bab8dc032c7134d10a09"
+    },
+    "F01/核验/核验结论.json": {
+      "bytes": 1277,
+      "sha256": "ea1c02d8df2f94501473e85dd455f6ffbb503850d2b03e77f1d16f9f8dccfc79"
+    },
+    "F01/核验/正文严格校验.log": {
+      "bytes": 314,
+      "sha256": "7da938ff12379679f53d3213204cdd05c5b83a75da4d56187c0f34fe2836e670"
+    },
+    "F01/核验报告.md": {
+      "bytes": 3781,
+      "sha256": "7187febb0812fe20bc80e04ab7a962c7ca70671fc4b758f7b50b1fa8d1941582"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "README.md": {
+      "bytes": 3600,
+      "sha256": "d6b6175afbbfd6ba90b3463fd3cffb0b98cda2fbd106485b0e051f838a9a428d"
+    },
+    "加强单文件/lean/Conjectures/Goldbach/FocusShortPoorCount.lean": {
+      "bytes": 124793,
+      "sha256": "424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e"
+    },
+    "加强单文件/核验/7项公理清单.json": {
+      "bytes": 1221,
+      "sha256": "4a1b8c71e47ffd872f7df67e8afac117389d86cf03e76018ea27915fc3d2d195"
+    },
+    "加强单文件/核验/单文件公理和原题类型检查.log": {
+      "bytes": 1574,
+      "sha256": "23da2c4ecdbcdf4bcb31a31c4268d2f6d405f2dc72f55d916bae2da56cf07872"
+    },
+    "加强单文件/核验/同名模块独立源码与产物.json": {
+      "bytes": 483,
+      "sha256": "f4ed02fb09ed191ccaa1b69c0196eeda9346b2a0f9e417ccd9d41d86e76c242e"
+    },
+    "加强单文件/核验/官方CLI离线静态校验.json": {
+      "bytes": 632,
+      "sha256": "e2348d07b2e07d07b258629b9945744c8077824d209ce48890eb85509ea0f599"
+    },
+    "加强单文件/核验/核验结论.json": {
+      "bytes": 847,
+      "sha256": "658b0ebd7cc41fc01ccd1122cf97ee8b304252c20896c4139c7071c9316c6e55"
+    },
+    "加强单文件/核验/独立公理检查.lean.txt": {
+      "bytes": 1011,
+      "sha256": "acdbcc0dd6a40af1976114d082cf5d8605a70174623fe06a105563983735247d"
+    },
+    "加强单文件/核验/独立编译.log": {
+      "bytes": 850,
+      "sha256": "7bdc9e48f63ba1483c53e2eaae7015c2e925c2a462954fd2551d3aac3713bc8a"
+    },
+    "加强单文件/核验/隔离单文件内核重放.log": {
+      "bytes": 592,
+      "sha256": "ba451b2be58a6aa5b8106f3fcf49c50afca7f87407c20b7cab8cac6b7cc42a19"
+    },
+    "加强单文件/核验/隔离社区模块哈希.json": {
+      "bytes": 9277,
+      "sha256": "468864f7bba0ed3fdc33ed07482357ef1dbe61c1ef57729f8e4447b875f9b2ee"
+    },
+    "加强单文件/核验说明.md": {
+      "bytes": 2784,
+      "sha256": "f65d6afbafcf95c7e48a1b61008c7519a708e6eceb8d1ba6926c7371533b7b8d"
+    },
+    "加强版/lean/Conjectures/Local/RobustCirculant.lean": {
+      "bytes": 13747,
+      "sha256": "8c1f13dac7de48d925186cc28408b118b3589cbda5c05d0b490230a0eaf46d78"
+    },
+    "加强版/lean/Conjectures/Local/SpikeBridge.lean": {
+      "bytes": 21629,
+      "sha256": "4cf1fb70b26072b72e66cc0371d88cf249f1700e69f6d8d4c87f01a19c25d561"
+    },
+    "加强版/lean/GoldbachLocal/Actual.lean": {
+      "bytes": 5962,
+      "sha256": "3b9a836cb72fe6e1809a9dcee64f877beae98b8cd14e0f17033dd0e1eb5f546d"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveActual.lean": {
+      "bytes": 5661,
+      "sha256": "8c020a124a96d19dd5537aa4f1ddd4aa561c0e4436695c8c6e9219890480e854"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveArea.lean": {
+      "bytes": 4776,
+      "sha256": "5a1941fc6cb4aedae19f797761113b4a20d2ca8b4610c6a5de946dda3328fe54"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveKernel.lean": {
+      "bytes": 12436,
+      "sha256": "4d6c46b6530cf2bb5ecc45619de8d171f606997124593b9414ed0da304906436"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveMoment.lean": {
+      "bytes": 10828,
+      "sha256": "e7b7bf8aa9794bfac28f8fd29b982ba67825fcdcc62ee3ba5ea56225753f4e09"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveScales.lean": {
+      "bytes": 7207,
+      "sha256": "e756e90a0a82c80186b7e729e8dda4cffbe6dfd3c0092ac801e4b5bc7c83e04f"
+    },
+    "加强版/lean/GoldbachLocal/AdaptiveTransfer.lean": {
+      "bytes": 4375,
+      "sha256": "f760e20fdc4b0bf7169f99522e4bf162f49e9c549a4a21835e1b95bd6bbf4e06"
+    },
+    "加强版/lean/GoldbachLocal/ArcCore.lean": {
+      "bytes": 29756,
+      "sha256": "976acb1a25f67135b894f5a65582a5cf494e1b2b6bf11abfeb114f2674e812f1"
+    },
+    "加强版/lean/GoldbachLocal/Consequences.lean": {
+      "bytes": 5889,
+      "sha256": "705153e6f6939b3b3607845b7f20d8de2586c8c94d0ce5ff70e0bad13f11dfed"
+    },
+    "加强版/lean/GoldbachLocal/DivisorMoment.lean": {
+      "bytes": 4973,
+      "sha256": "fcb379e745b2333ef4eb7cc8e8643308eaebb004d224bf1406e5deb4b847895e"
+    },
+    "加强版/lean/GoldbachLocal/FocusQuantitative.lean": {
+      "bytes": 7073,
+      "sha256": "b81a281431cadc02e61f6cb91af1dc41d5340ea7b5a71ed1d8e1810b1d4bbb87"
+    },
+    "加强版/lean/GoldbachLocal/GramPowers.lean": {
+      "bytes": 5481,
+      "sha256": "387c801d5f2be48c8f66fbd7caab933e4f57c57927cb15158dc1534c4e0bce9c"
+    },
+    "加强版/lean/GoldbachLocal/HighActual.lean": {
+      "bytes": 4803,
+      "sha256": "72ce5ea73cef3f73dce3ef1c2ffc074d66be08beea80a8bb430cd3299d03be58"
+    },
+    "加强版/lean/GoldbachLocal/HighBounds.lean": {
+      "bytes": 8375,
+      "sha256": "c0273a20686081d928f74ca443bdfaf0ab6a55eadc646dfa01914b93a283624b"
+    },
+    "加强版/lean/GoldbachLocal/HighScales.lean": {
+      "bytes": 8421,
+      "sha256": "2c31a71d3457893c2128732281e5f32553ab61c6ac7e909c8bd265c4c8162541"
+    },
+    "加强版/lean/GoldbachLocal/HighTransfer.lean": {
+      "bytes": 5973,
+      "sha256": "456a4566af17c5cd7413e4984334fda8aa33a6e811bba4842fe79f8d37a11590"
+    },
+    "加强版/lean/GoldbachLocal/LayerCost.lean": {
+      "bytes": 8019,
+      "sha256": "920f1b3518fe8cdccd638b2fd1b28927615b4fcaaa5a7dabcdd95d72b17a5167"
+    },
+    "加强版/lean/GoldbachLocal/LocalParseval.lean": {
+      "bytes": 24030,
+      "sha256": "fddf5559a57cc0515199cd3b046cead4e4b438732fc0035a1a63cf45107116b7"
+    },
+    "加强版/lean/GoldbachLocal/LongRuns.lean": {
+      "bytes": 8516,
+      "sha256": "412504ad0e79372fe35fad1f77bcea633d01eeb1349f26cfad7cbc953f37cedf"
+    },
+    "加强版/lean/GoldbachLocal/PieceIntegrals.lean": {
+      "bytes": 6617,
+      "sha256": "341d1fb65ad5ffe5afbebd959e21eb2e415a8aa19f2b3d1b95f25728876b2ae0"
+    },
+    "加强版/lean/GoldbachLocal/PiecePrice.lean": {
+      "bytes": 3995,
+      "sha256": "9f704a645dbcc9b40df156ce24cc144bc3030938d06f9937a71d7fc59e957fd9"
+    },
+    "加强版/lean/GoldbachLocal/Pieces.lean": {
+      "bytes": 4626,
+      "sha256": "2e4abdb9c97aeaf3fde3825d2101a38d23db8909dc4b21b694116f740e414a15"
+    },
+    "加强版/lean/GoldbachLocal/RankTest.lean": {
+      "bytes": 3999,
+      "sha256": "df144867b8cf658f249b4923381c6abcfca15618726a96b06265a85314742c4e"
+    },
+    "加强版/lean/GoldbachLocal/RationalGram.lean": {
+      "bytes": 5065,
+      "sha256": "990b5603c5d10509b145d3ec27f0c6592c1839b5355d66cfe22155de447e8db0"
+    },
+    "加强版/lean/GoldbachLocal/ScalarTest.lean": {
+      "bytes": 4403,
+      "sha256": "5cb03cc6364e6d325c1a140932ade7a4b796b2dbe6f62ca56b5baee384f61535"
+    },
+    "加强版/lean/GoldbachLocal/Scales.lean": {
+      "bytes": 9266,
+      "sha256": "ce9ed910bbcf7b7fc3ee17216231fba611090c0c65614f9b3355a2b20cefd7f4"
+    },
+    "加强版/lean/GoldbachLocal/Spectrum.lean": {
+      "bytes": 10512,
+      "sha256": "17da3d1472a9beb2a720eedf8a6db3f9da0fa2d4b987c4b7fc249fad5951a52e"
+    },
+    "加强版/lean/GoldbachLocal/Weighted.lean": {
+      "bytes": 11771,
+      "sha256": "4034ca263dc0bcde195113c60f677b60fe14509ad50cfdf88860cdd325d1f39b"
+    },
+    "加强版/SOURCES.md": {
+      "bytes": 3498,
+      "sha256": "86b32a7d70adb22facf5058179eca07bf8ebeb481c536a918df8aa1db162dc4b"
+    },
+    "加强版/核验/31项公理清单.json": {
+      "bytes": 5053,
+      "sha256": "2333cdc7b376d9f8c78a419a02cf27074a9da5540903a98f5172d2d26cfdea86"
+    },
+    "加强版/核验/Conjectures.Local.RobustCirculant.kproof": {
+      "bytes": 101731,
+      "sha256": "818dbc1e0367951d97947effe745d93f5020d8cd3f6aa0a68ca7ec29a0e58993"
+    },
+    "加强版/核验/Conjectures.Local.SpikeBridge.kproof": {
+      "bytes": 190361,
+      "sha256": "d77ffbd13def454214a482ae09b34cefc8906e74a14a17c5f1db786ff35f7655"
+    },
+    "加强版/核验/LocalRobustCirculant.txt": {
+      "bytes": 409,
+      "sha256": "2f28694f0e8a8304da26f070f106f37f0d990851a480dcab079cb347539b5b77"
+    },
+    "加强版/核验/LocalSpikeBridge.txt": {
+      "bytes": 1645,
+      "sha256": "13490cb733f827fd4a06651ec36f81fc49b73b80fce177a09a96157ff1df2bbd"
+    },
+    "加强版/核验/StrengthAudit.lean.txt": {
+      "bytes": 1561,
+      "sha256": "8708fa16026823fd159fb560d57620a7cde309bf1ecda3fcb6c060b37f0fcbca"
+    },
+    "加强版/核验/公理审计.log": {
+      "bytes": 3145,
+      "sha256": "69237d1af5463a89c13009d793fab682961c95a5b34c4fd432c9af6d56a7b2b0"
+    },
+    "加强版/核验/加强版最终模块内核重放.log": {
+      "bytes": 264,
+      "sha256": "4a04a22501cc3e98ee4259d1392d52c58adaf6a0ec5507a70956f242e535a91b"
+    },
+    "加强版/核验/加强版编译.log": {
+      "bytes": 598,
+      "sha256": "fb2f964411497608f5c73fccf8c0f6e5d9abd3f760e46d094980640d26ac23d9"
+    },
+    "加强版/核验/循环秩界KProof.log": {
+      "bytes": 494,
+      "sha256": "deb26f2894bfe03c96f3ad739ea70aa5899f8269e81f7349ca264d96f37b1f9d"
+    },
+    "加强版/核验/短窗归约KProof.log": {
+      "bytes": 482,
+      "sha256": "ab5f87509ef0893788e5e74788cbdf8af824c2f9d193676b3f9d6656a959fcf6"
+    },
+    "加强版/核验/顺序与哈希.json": {
+      "bytes": 13470,
+      "sha256": "8a7e71de9d5f4c43c86d70f580e613bc8b6acfc3ab2a87df4852c8d7941ee5ac"
+    },
+    "加强版/核验报告.md": {
+      "bytes": 3479,
+      "sha256": "fec657920fb0de456b387e7e852f8164ff1764c47c1e24e32c90739ee8edac3a"
+    },
+    "加强版/高阶矩证明.md": {
+      "bytes": 6156,
+      "sha256": "8a791000871702903c01c7ed0baeb83a3a5779bff1874e0ae2e318b586b957f9"
+    },
+    "来源与定理适用范围.md": {
+      "bytes": 7693,
+      "sha256": "025b5c72df121b4905baa869b1baa88a0c90107bdc9e7505665c239a1e72a016"
+    },
+    "核对交付清单.py": {
+      "bytes": 1699,
+      "sha256": "7c2696b778edcccdaad7befcc0d2099f788cdd2db9a04275125859503fc17bbc"
+    },
+    "附录/原始声明/FocusShortPoorCount.lean.txt": {
+      "bytes": 635,
+      "sha256": "f14cb83ded33e1aa73ef36dcf87aa4f38d327eecc28a9a4dac2e2e97cdda3218"
+    },
+    "附录/原始声明/完成正文后官网详情.json": {
+      "bytes": 4795,
+      "sha256": "a84ab900f0dcdca1b7a80893cdd55607c04031a0ef2ed3851e4c5c717f24a547"
+    },
+    "附录/原始声明/选题时官网详情.json": {
+      "bytes": 3202,
+      "sha256": "2479205fb76b1c09d97f8ab7bfee33538f9af96f763dc78ceadcf22df94a5593"
+    },
+    "附录/独立核验/Conjectures.Goldbach.AtgWheelAssembly.kproof": {
+      "bytes": 243430,
+      "sha256": "55c92f813f87fced70f4442351bad1f6d4da65e83f662abe4ff3cd5bec95a77a"
+    },
+    "附录/独立核验/Conjectures.Goldbach.AtgWheelTail.kproof": {
+      "bytes": 219712,
+      "sha256": "2d27cba8fe7a248346a2d03e503602a3e4fbf4a5b695905a2bf8f2d9d280c32b"
+    },
+    "附录/独立核验/Conjectures.Local.FocusFromPublished.kproof": {
+      "bytes": 271438,
+      "sha256": "ba1e63ac6194b829ecb2aeb3d8669ad14402ad0386a81358a7a26d69f198c007"
+    },
+    "附录/独立核验/FocusFromPublished.lean": {
+      "bytes": 20747,
+      "sha256": "afe9724a94e9859b2eb32c0170551fdd8ea3dfd8f46387d09a2337291e0eeab8"
+    },
+    "附录/独立核验/LocalFocusReduction.txt": {
+      "bytes": 4559,
+      "sha256": "31f9d66412e4168674d00c4b0b88d7800aba2d8b8f5059ce4363406124479410"
+    },
+    "附录/独立核验/完整归约重放.log": {
+      "bytes": 650,
+      "sha256": "010ffaff732608363ffe8a75668b1636246cb25cd8a1e575a285a51f051daecf"
+    },
+    "附录/独立核验/标准Lean单模块重放.log": {
+      "bytes": 275,
+      "sha256": "f52d65133a71bd3915e2d7502f9a2650399cee3efc32e110e6cf9cb5fdeaf8d1"
+    },
+    "附录/素数对数/lean/GoldbachLocal/LogEndpoint.lean": {
+      "bytes": 665,
+      "sha256": "a9fd99cbc3f5d60ad3724470252693d9833e93ffed6c5ff7693b8f60b06039ae"
+    },
+    "附录/素数对数/lean/GoldbachLocal/LogSpectrum.lean": {
+      "bytes": 6373,
+      "sha256": "e10e379f32fa68f85fdac2926fa9b2b80ead54036f32ebc451584a3d927ed474"
+    },
+    "附录/素数对数/数学说明.md": {
+      "bytes": 3541,
+      "sha256": "0885ca44049cabc3a3b73da537a70b3fcd878e39a4c575226bbb766eae5b87a6"
+    },
+    "附录/素数对数/核验/242份依赖双哈希与顺序.json": {
+      "bytes": 206783,
+      "sha256": "819197a795cd3e8fd212aeb4909ebe9a9d0889050f97bf9ce2ee639d5a551467"
+    },
+    "附录/素数对数/核验/LogAudit.lean.txt": {
+      "bytes": 286,
+      "sha256": "94c884f75928dc80f5baa0d91d78ad6f2b7dd15ccd9c0b840a729cb44b1784de"
+    },
+    "附录/素数对数/核验/公理清单.json": {
+      "bytes": 792,
+      "sha256": "78b4dc516fdf229a55d9fd9af61270733739d6e3dbc00a6e54cef9d067a6e0a7"
+    },
+    "附录/素数对数/核验/实际算术应用编译.log": {
+      "bytes": 226,
+      "sha256": "fee2f36f51b9a1e1ff5a0df2505eadada3d38b3bc6c297669cb7e7237ef3f383"
+    },
+    "附录/素数对数/核验/末批构建.log": {
+      "bytes": 379,
+      "sha256": "253de2796b4aeabd1453c0c9621e7b6df3531a57ad2c20a77a85740ab8960eaa"
+    },
+    "附录/素数对数/核验/独立性分支公理.log": {
+      "bytes": 669,
+      "sha256": "f3de65eda02f4bab9b440fd6fc987f55ef78dcfb4a86fe95cb61431364c22eb1"
+    },
+    "附录/素数对数/核验/独立性应用内核重放.log": {
+      "bytes": 264,
+      "sha256": "5acacc8d79c1857c653bdf0a16786954b06610deb30d1d7f9dd183ec17a2ef4b"
+    },
+    "附录/素数对数/核验/社区导入顺序.json": {
+      "bytes": 21286,
+      "sha256": "c7e984fc29e97d22e521945d41cb80e2c97d24c0b01b6257989b73774c1296a4"
+    }
+  }
+}

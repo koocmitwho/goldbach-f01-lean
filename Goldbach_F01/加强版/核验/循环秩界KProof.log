@@ -1,0 +1,6 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 12891 MiB, free virtual 26526 MiB, mode VerifyProof.
+Started lake PID 26924 in the limited process tree.
+MODULES Conjectures.Local.RobustCirculant
+DEFS ResearchSupport.Defs
+ACCEPTED (check): Conjectures.Local.RobustCirculant; axioms [propext, Quot.sound, Classical.choice]; kernel re-checked 31 constants of [ResearchSupport.Defs, Conjectures.Local.RobustCirculant]
+Exit 0, peak committed 9522.1 MiB, duration 28.13 s.

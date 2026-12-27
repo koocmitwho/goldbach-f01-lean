@@ -1,0 +1,17 @@
+{
+  "verified_import_pool": 70,
+  "local_static_check": "PASS",
+  "online_submission": false,
+  "task": "L-goldbach-focus-short-poor-count",
+  "module": "Conjectures.Goldbach.FocusShortPoorCount",
+  "statement_sha256": "8dfb4e5171db7d8d4a930a5b6615e48db7a73baa70a73cf89d329d256ea6a183",
+  "declaration_identical": true,
+  "manifest": [
+    {
+      "bytes": 124793,
+      "path": "lean/Conjectures/Goldbach/FocusShortPoorCount.lean",
+      "sha256": "424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e"
+    }
+  ],
+  "bundle_sha256": "424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e"
+}

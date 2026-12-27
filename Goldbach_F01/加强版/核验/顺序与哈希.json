@@ -1,0 +1,366 @@
+{
+  "module_order": [
+    {
+      "name": "GoldbachLocal.LocalParseval",
+      "source": "GoldbachLocal/LocalParseval.lean",
+      "sha256": "fddf5559a57cc0515199cd3b046cead4e4b438732fc0035a1a63cf45107116b7",
+      "imports": [
+        "Mathlib",
+        "Conjectures.Goldbach.KcOmegaVeryShortAsymptotic.ShortParseval"
+      ],
+      "lines": 415,
+      "olean_sha256": "576c70245f75196e096f2064a4d7283f08ab40d81678546bd346a7d7f1a5f605",
+      "compiled": "2026-12-26T08:07:31.621Z"
+    },
+    {
+      "name": "GoldbachLocal.ArcCore",
+      "source": "GoldbachLocal/ArcCore.lean",
+      "sha256": "976acb1a25f67135b894f5a65582a5cf494e1b2b6bf11abfeb114f2674e812f1",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 639,
+      "olean_sha256": "d33b8869385abda566285c6a02b558c7f169e88906f349264176d31f00740818",
+      "compiled": "2026-12-26T08:06:54.040Z"
+    },
+    {
+      "name": "GoldbachLocal.LayerCost",
+      "source": "GoldbachLocal/LayerCost.lean",
+      "sha256": "920f1b3518fe8cdccd638b2fd1b28927615b4fcaaa5a7dabcdd95d72b17a5167",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 181,
+      "olean_sha256": "03452c7198feba4e590b796ea4f4cc25127478ee53d450d3a99e55b3f8f7eeb9",
+      "compiled": "2026-12-26T08:08:00.731Z"
+    },
+    {
+      "name": "GoldbachLocal.Scales",
+      "source": "GoldbachLocal/Scales.lean",
+      "sha256": "ce9ed910bbcf7b7fc3ee17216231fba611090c0c65614f9b3355a2b20cefd7f4",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 189,
+      "olean_sha256": "ea4daab5489bae8f6eefd7f5fd120279287f4db9818e6b9f7cdea4034062cd78",
+      "compiled": "2026-12-26T08:06:24.173Z"
+    },
+    {
+      "name": "GoldbachLocal.Spectrum",
+      "source": "GoldbachLocal/Spectrum.lean",
+      "sha256": "17da3d1472a9beb2a720eedf8a6db3f9da0fa2d4b987c4b7fc249fad5951a52e",
+      "imports": [
+        "GoldbachLocal.LocalParseval",
+        "GoldbachLocal.ArcCore",
+        "GoldbachLocal.LayerCost",
+        "GoldbachLocal.Scales"
+      ],
+      "lines": 210,
+      "olean_sha256": "3ec757afb0ea74fb9e290e2539ce89a9b8047eb5916e2ce5eb215709d50bdc0b",
+      "compiled": "2026-12-26T08:09:39.405Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveScales",
+      "source": "GoldbachLocal/AdaptiveScales.lean",
+      "sha256": "e756e90a0a82c80186b7e729e8dda4cffbe6dfd3c0092ac801e4b5bc7c83e04f",
+      "imports": [
+        "GoldbachLocal.Scales"
+      ],
+      "lines": 139,
+      "olean_sha256": "17d60bf2f19696cc22c00c2b789288693511030c1da9753dbcc03602ded3e93e",
+      "compiled": "2026-12-26T08:40:24.205Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveKernel",
+      "source": "GoldbachLocal/AdaptiveKernel.lean",
+      "sha256": "4d6c46b6530cf2bb5ecc45619de8d171f606997124593b9414ed0da304906436",
+      "imports": [
+        "GoldbachLocal.ArcCore"
+      ],
+      "lines": 254,
+      "olean_sha256": "4c61e0a63d8b5d6fbfc2a86c06c678fe4a0f9dc3b467f76bba9baa93a3f41193",
+      "compiled": "2026-12-26T08:41:20.172Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveMoment",
+      "source": "GoldbachLocal/AdaptiveMoment.lean",
+      "sha256": "e7b7bf8aa9794bfac28f8fd29b982ba67825fcdcc62ee3ba5ea56225753f4e09",
+      "imports": [
+        "GoldbachLocal.Spectrum",
+        "GoldbachLocal.AdaptiveScales",
+        "GoldbachLocal.AdaptiveKernel"
+      ],
+      "lines": 229,
+      "olean_sha256": "e4b47876e3c97a375a175814e1f5a78ba2dc2f7f01e99677c78530fe1d170f75",
+      "compiled": "2026-12-26T08:42:46.195Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveArea",
+      "source": "GoldbachLocal/AdaptiveArea.lean",
+      "sha256": "5a1941fc6cb4aedae19f797761113b4a20d2ca8b4610c6a5de946dda3328fe54",
+      "imports": [
+        "GoldbachLocal.AdaptiveMoment"
+      ],
+      "lines": 103,
+      "olean_sha256": "af20ee8323d465fe73a60d5641f4c018508efb3a71759fd294514df9eebc2038",
+      "compiled": "2026-12-26T08:44:08.669Z"
+    },
+    {
+      "name": "GoldbachLocal.GramPowers",
+      "source": "GoldbachLocal/GramPowers.lean",
+      "sha256": "387c801d5f2be48c8f66fbd7caab933e4f57c57927cb15158dc1534c4e0bce9c",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 115,
+      "olean_sha256": "f29f4ed2aeee023e84afb614814d90aa2c220c64c248106357e055784f9f0181",
+      "compiled": "2026-12-26T08:56:31.533Z"
+    },
+    {
+      "name": "GoldbachLocal.DivisorMoment",
+      "source": "GoldbachLocal/DivisorMoment.lean",
+      "sha256": "fcb379e745b2333ef4eb7cc8e8643308eaebb004d224bf1406e5deb4b847895e",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 113,
+      "olean_sha256": "c349b4ac9cbc3a8d95019081c367020bad4b0c631f3697d450fa2d9a3c67fca2",
+      "compiled": "2026-12-26T08:56:57.263Z"
+    },
+    {
+      "name": "GoldbachLocal.RationalGram",
+      "source": "GoldbachLocal/RationalGram.lean",
+      "sha256": "990b5603c5d10509b145d3ec27f0c6592c1839b5355d66cfe22155de447e8db0",
+      "imports": [
+        "GoldbachLocal.GramPowers",
+        "GoldbachLocal.DivisorMoment"
+      ],
+      "lines": 135,
+      "olean_sha256": "0b812a243597e18eebdce4cefa010ec6c2b68f4f77517eb9d38d591af7b5eef0",
+      "compiled": "2026-12-26T08:58:08.772Z"
+    },
+    {
+      "name": "GoldbachLocal.Pieces",
+      "source": "GoldbachLocal/Pieces.lean",
+      "sha256": "2e4abdb9c97aeaf3fde3825d2101a38d23db8909dc4b21b694116f740e414a15",
+      "imports": [
+        "GoldbachLocal.AdaptiveArea",
+        "GoldbachLocal.RationalGram"
+      ],
+      "lines": 108,
+      "olean_sha256": "b433c65de49ec5d710be686cfa5f0c01e68ebe473a12e1c46a8b1a7fcf75ed5b",
+      "compiled": "2026-12-26T09:06:38.222Z"
+    },
+    {
+      "name": "GoldbachLocal.PieceIntegrals",
+      "source": "GoldbachLocal/PieceIntegrals.lean",
+      "sha256": "341d1fb65ad5ffe5afbebd959e21eb2e415a8aa19f2b3d1b95f25728876b2ae0",
+      "imports": [
+        "GoldbachLocal.Pieces"
+      ],
+      "lines": 134,
+      "olean_sha256": "67434bf26b712c33cdb40e7dabc5bb4462b68a31bf0822c9417aa39f1f1c4d97",
+      "compiled": "2026-12-26T09:08:06.259Z"
+    },
+    {
+      "name": "GoldbachLocal.PiecePrice",
+      "source": "GoldbachLocal/PiecePrice.lean",
+      "sha256": "9f704a645dbcc9b40df156ce24cc144bc3030938d06f9937a71d7fc59e957fd9",
+      "imports": [
+        "GoldbachLocal.PieceIntegrals"
+      ],
+      "lines": 84,
+      "olean_sha256": "bcc5a3963bd0751fcd519b4dedf978bf76375de2a9376aef6849463328ed555f",
+      "compiled": "2026-12-26T09:08:58.938Z"
+    },
+    {
+      "name": "GoldbachLocal.HighScales",
+      "source": "GoldbachLocal/HighScales.lean",
+      "sha256": "2c31a71d3457893c2128732281e5f32553ab61c6ac7e909c8bd265c4c8162541",
+      "imports": [
+        "GoldbachLocal.AdaptiveScales"
+      ],
+      "lines": 166,
+      "olean_sha256": "40eb2d596eaa6c60844a8cb5eed0b8be3c075d2e87b9d3dfe62db1ed26a65742",
+      "compiled": "2026-12-26T09:07:04.839Z"
+    },
+    {
+      "name": "GoldbachLocal.HighBounds",
+      "source": "GoldbachLocal/HighBounds.lean",
+      "sha256": "c0273a20686081d928f74ca443bdfaf0ab6a55eadc646dfa01914b93a283624b",
+      "imports": [
+        "GoldbachLocal.PiecePrice",
+        "GoldbachLocal.HighScales"
+      ],
+      "lines": 182,
+      "olean_sha256": "97a5a36ab297be6f944d119817375f824cf895b284f93dac2e99bb7a9ad01f53",
+      "compiled": "2026-12-26T09:10:03.071Z"
+    },
+    {
+      "name": "GoldbachLocal.HighTransfer",
+      "source": "GoldbachLocal/HighTransfer.lean",
+      "sha256": "456a4566af17c5cd7413e4984334fda8aa33a6e811bba4842fe79f8d37a11590",
+      "imports": [
+        "GoldbachLocal.HighBounds"
+      ],
+      "lines": 123,
+      "olean_sha256": "0a438262ad9f50aff212b6c3378f1c5437e399b54dc8952654c86e425ce74961",
+      "compiled": "2026-12-26T09:10:30.163Z"
+    },
+    {
+      "name": "Conjectures.Local.SpikeBridge",
+      "source": "Conjectures/Local/SpikeBridge.lean",
+      "sha256": "4cf1fb70b26072b72e66cc0371d88cf249f1700e69f6d8d4c87f01a19c25d561",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 473,
+      "olean_sha256": "b7f2550f4a5ab6535561d7f4903a9669f4bd2fe655fd784505a362b6468e37cb",
+      "compiled": "2026-12-26T08:08:27.236Z"
+    },
+    {
+      "name": "Conjectures.Local.RobustCirculant",
+      "source": "Conjectures/Local/RobustCirculant.lean",
+      "sha256": "8c1f13dac7de48d925186cc28408b118b3589cbda5c05d0b490230a0eaf46d78",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 319,
+      "olean_sha256": "b316c7a0fd60c48a4027db8fbedfeba6196e28641143e92cba2ba6aa3ec64eb1",
+      "compiled": "2026-12-26T08:22:17.512Z"
+    },
+    {
+      "name": "GoldbachLocal.RankTest",
+      "source": "GoldbachLocal/RankTest.lean",
+      "sha256": "df144867b8cf658f249b4923381c6abcfca15618726a96b06265a85314742c4e",
+      "imports": [
+        "Conjectures.Local.SpikeBridge",
+        "Conjectures.Local.RobustCirculant",
+        "GoldbachLocal.Scales"
+      ],
+      "lines": 94,
+      "olean_sha256": "933789febf0742011c699990e4df8fa1266676f7bd983e3c9c9e1a09f724debf",
+      "compiled": "2026-12-26T08:24:22.148Z"
+    },
+    {
+      "name": "GoldbachLocal.Actual",
+      "source": "GoldbachLocal/Actual.lean",
+      "sha256": "3b9a836cb72fe6e1809a9dcee64f877beae98b8cd14e0f17033dd0e1eb5f546d",
+      "imports": [
+        "GoldbachLocal.Spectrum",
+        "Conjectures.Goldbach.AtgMovingMinorVariance",
+        "Conjectures.Goldbach.PerelliPintz1993WeightedGoldbachShortIntervalL2",
+        "Conjectures.Goldbach.GmUnsmoothPsiAp"
+      ],
+      "lines": 123,
+      "olean_sha256": "54d2500fb5dd87f5b0e228d8c408c3bfd8e975da1413f90ba6a4c2f378e25624",
+      "compiled": "2026-12-26T19:07:40.351Z"
+    },
+    {
+      "name": "GoldbachLocal.Consequences",
+      "source": "GoldbachLocal/Consequences.lean",
+      "sha256": "705153e6f6939b3b3607845b7f20d8de2586c8c94d0ce5ff70e0bad13f11dfed",
+      "imports": [
+        "GoldbachLocal.RankTest",
+        "GoldbachLocal.Actual"
+      ],
+      "lines": 122,
+      "olean_sha256": "ff587171b45e69a4a6f002491409ccef01406fc859d40e26490318a7d89475fd",
+      "compiled": "2026-12-26T19:08:05.074Z"
+    },
+    {
+      "name": "GoldbachLocal.Weighted",
+      "source": "GoldbachLocal/Weighted.lean",
+      "sha256": "4034ca263dc0bcde195113c60f677b60fe14509ad50cfdf88860cdd325d1f39b",
+      "imports": [
+        "Mathlib",
+        "Conjectures.Goldbach.AtgWheelAssembly",
+        "Conjectures.Goldbach.AtgWheelTail",
+        "Conjectures.Goldbach.AtgQuarterMixedSaving",
+        "Conjectures.Goldbach.AtgOriginResidualSaving",
+        "Conjectures.Goldbach.AtgResidualMajor",
+        "GoldbachLocal.Consequences"
+      ],
+      "lines": 245,
+      "olean_sha256": "200cd9392a9075ab0d3917cf1df41ca00b6511334e8fdd558177881240a2834f",
+      "compiled": "2026-12-26T19:17:39.300Z"
+    },
+    {
+      "name": "GoldbachLocal.LongRuns",
+      "source": "GoldbachLocal/LongRuns.lean",
+      "sha256": "412504ad0e79372fe35fad1f77bcea633d01eeb1349f26cfad7cbc953f37cedf",
+      "imports": [
+        "GoldbachLocal.HighTransfer",
+        "GoldbachLocal.RankTest"
+      ],
+      "lines": 185,
+      "olean_sha256": "51a06fc7e678c075d29bab3f819d9101b2fa43bc3e3569a9d5e616e9ff0662e0",
+      "compiled": "2026-12-26T09:23:02.127Z"
+    },
+    {
+      "name": "GoldbachLocal.FocusQuantitative",
+      "source": "GoldbachLocal/FocusQuantitative.lean",
+      "sha256": "b81a281431cadc02e61f6cb91af1dc41d5340ea7b5a71ed1d8e1810b1d4bbb87",
+      "imports": [
+        "GoldbachLocal.LongRuns"
+      ],
+      "lines": 146,
+      "olean_sha256": "3fffb6da55b27d6cfe5358507587e02bf710a0fd1b6e7c8ce65dbbf2a8707338",
+      "compiled": "2026-12-26T09:40:45.426Z"
+    },
+    {
+      "name": "GoldbachLocal.HighActual",
+      "source": "GoldbachLocal/HighActual.lean",
+      "sha256": "72ce5ea73cef3f73dce3ef1c2ffc074d66be08beea80a8bb430cd3299d03be58",
+      "imports": [
+        "GoldbachLocal.HighTransfer",
+        "GoldbachLocal.Weighted",
+        "GoldbachLocal.FocusQuantitative",
+        "Conjectures.Goldbach.DivisorCountSubpower"
+      ],
+      "lines": 99,
+      "olean_sha256": "253be1275107773a6541c303ed9ef53e040ec9c1c48ec0e5ff76a5c65912d19c",
+      "compiled": "2026-12-26T19:29:06.478Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveTransfer",
+      "source": "GoldbachLocal/AdaptiveTransfer.lean",
+      "sha256": "f760e20fdc4b0bf7169f99522e4bf162f49e9c549a4a21835e1b95bd6bbf4e06",
+      "imports": [
+        "GoldbachLocal.AdaptiveMoment"
+      ],
+      "lines": 85,
+      "olean_sha256": "1ab0d142f6dd794b0d9b8b4c7f5cce629dd80732c5adb87bf950b403f22a4359",
+      "compiled": "2026-12-26T08:43:43.072Z"
+    },
+    {
+      "name": "GoldbachLocal.AdaptiveActual",
+      "source": "GoldbachLocal/AdaptiveActual.lean",
+      "sha256": "8c020a124a96d19dd5537aa4f1ddd4aa561c0e4436695c8c6e9219890480e854",
+      "imports": [
+        "GoldbachLocal.AdaptiveTransfer",
+        "GoldbachLocal.AdaptiveArea",
+        "GoldbachLocal.Actual"
+      ],
+      "lines": 114,
+      "olean_sha256": "c63d8138f41cf8b889a2cbaac9661cd707647570cc87ec9c5c2e13b58d04429b",
+      "compiled": "2026-12-26T19:12:27.698Z"
+    },
+    {
+      "name": "GoldbachLocal.ScalarTest",
+      "source": "GoldbachLocal/ScalarTest.lean",
+      "sha256": "5cb03cc6364e6d325c1a140932ade7a4b796b2dbe6f62ca56b5baee384f61535",
+      "imports": [
+        "GoldbachLocal.LongRuns"
+      ],
+      "lines": 97,
+      "olean_sha256": "e753691bbebe63f336ff1f85da9a083d0870d70a4024e09abf920b5cda3f9cba",
+      "compiled": "2026-12-26T09:43:30.632Z"
+    }
+  ],
+  "external_dependencies": 870,
+  "excludes": [
+    "Conjectures.Goldbach.FocusShortPoorCount",
+    "Conjectures.Goldbach.AtgShortLossLogSaving"
+  ]
+}

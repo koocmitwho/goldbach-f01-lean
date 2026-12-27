@@ -1,0 +1,78 @@
+(by
+  classical
+  let Ev (pred : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → pred n
+  let l (n : ℕ) := Real.log n
+  let pr (x : ℕ) := if x.Prime then l x else 0
+  let model (x : ℕ) : ℝ := if Nat.Coprime x 30 then 15/4 else 0
+  let err (x : ℕ) := pr x - model x
+  let wave (n : ℕ) (f : ℕ → ℝ) (t : ℝ) : ℂ :=
+    ∑ x ∈ Finset.Icc 3 (n-3), (f x:ℂ) * Complex.exp (2*Real.pi*Complex.I*x*t)
+  let J (n : ℕ) (f g : ℕ → ℝ) (t : ℝ) :=
+    (wave n f t * wave n g t * Complex.exp (-2*Real.pi*Complex.I*n*t)).re
+  let r₀ (n : ℕ) : ℝ := 1/(6*(n:ℝ))
+  let arc (n : ℕ) (f g : ℕ → ℝ) := ∫ t in r₀ n..(1/4:ℝ), J n f g t
+  let full (n : ℕ) (f g : ℕ → ℝ) := ∫ t in (0:ℝ)..(1/4:ℝ), J n f g t
+  exact ∀ ε : ℝ, 0 < ε → Ev fun n => |full n model err| ≤ ε*n) →
+(by
+  classical
+  let Ev (pred : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → pred n
+  let l (n : ℕ) := Real.log n
+  let pr (x : ℕ) := if x.Prime then l x else 0
+  let model (x : ℕ) : ℝ := if Nat.Coprime x 30 then 15/4 else 0
+  let err (x : ℕ) := pr x - model x
+  let wave (n : ℕ) (f : ℕ → ℝ) (t : ℝ) : ℂ :=
+    ∑ x ∈ Finset.Icc 3 (n-3), (f x:ℂ) * Complex.exp (2*Real.pi*Complex.I*x*t)
+  let J (n : ℕ) (f g : ℕ → ℝ) (t : ℝ) :=
+    (wave n f t * wave n g t * Complex.exp (-2*Real.pi*Complex.I*n*t)).re
+  let r₀ (n : ℕ) : ℝ := 1/(6*(n:ℝ))
+  let arc (n : ℕ) (f g : ℕ → ℝ) := ∫ t in r₀ n..(1/4:ℝ), J n f g t
+  let full (n : ℕ) (f g : ℕ → ℝ) := ∫ t in (0:ℝ)..(1/4:ℝ), J n f g t
+  exact ∀ ε : ℝ, 0 < ε → Ev fun n => |(∫ t in (0:ℝ)..r₀ n, J n err err t)| ≤ ε*n) →
+(by
+  classical
+  let Ev (pred : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → pred n
+  let l (n : ℕ) := Real.log n
+  let pr (x : ℕ) := if x.Prime then l x else 0
+  let model (x : ℕ) : ℝ := if Nat.Coprime x 30 then 15/4 else 0
+  let err (x : ℕ) := pr x - model x
+  let wave (n : ℕ) (f : ℕ → ℝ) (t : ℝ) : ℂ :=
+    ∑ x ∈ Finset.Icc 3 (n-3), (f x:ℂ) * Complex.exp (2*Real.pi*Complex.I*x*t)
+  let J (n : ℕ) (f g : ℕ → ℝ) (t : ℝ) :=
+    (wave n f t * wave n g t * Complex.exp (-2*Real.pi*Complex.I*n*t)).re
+  let r₀ (n : ℕ) : ℝ := 1/(6*(n:ℝ))
+  let arc (n : ℕ) (f g : ℕ → ℝ) := ∫ t in r₀ n..(1/4:ℝ), J n f g t
+  let major (n : ℕ) (t : ℝ) := ∃ q ∈ Finset.Icc 1 (⌊l n ^ 2⌋₊), ∃ b ∈ Finset.range (q+1),
+    |q*t - (b:ℝ)| ≤ l n ^ 2 / n
+  let minor (n : ℕ) (t : ℝ) := @ite ℝ (major n t) (Classical.propDecidable _) 0 (J n err err t)
+  let cutArc (n : ℕ) := ∫ t in r₀ n..(1/4:ℝ), minor n t
+  exact Ev fun n => -(8/100:ℝ)*n ≤ arc n err err - cutArc n) →
+(by
+  classical
+  let Ev (pred : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → pred n
+  let l (n : ℕ) := Real.log n
+  let pr (x : ℕ) := if x.Prime then l x else 0
+  let model (x : ℕ) : ℝ := if Nat.Coprime x 30 then 15/4 else 0
+  let err (x : ℕ) := pr x - model x
+  let wave (n : ℕ) (f : ℕ → ℝ) (t : ℝ) : ℂ :=
+    ∑ x ∈ Finset.Icc 3 (n-3), (f x:ℂ) * Complex.exp (2*Real.pi*Complex.I*x*t)
+  let J (n : ℕ) (f g : ℕ → ℝ) (t : ℝ) :=
+    (wave n f t * wave n g t * Complex.exp (-2*Real.pi*Complex.I*n*t)).re
+  let r₀ (n : ℕ) : ℝ := 1/(6*(n:ℝ))
+  let arc (n : ℕ) (f g : ℕ → ℝ) := ∫ t in r₀ n..(1/4:ℝ), J n f g t
+  let major (n : ℕ) (t : ℝ) := ∃ q ∈ Finset.Icc 1 (⌊l n ^ 2⌋₊), ∃ b ∈ Finset.range (q+1),
+    |q*t - (b:ℝ)| ≤ l n ^ 2 / n
+  let minor (n : ℕ) (t : ℝ) := @ite ℝ (major n t) (Classical.propDecidable _) 0 (J n err err t)
+  let cutArc (n : ℕ) := ∫ t in r₀ n..(1/4:ℝ), minor n t
+  let L (m : ℕ) := max (0:ℝ) (-(cutArc m)/(m:ℝ))
+  let H (n : ℕ) := Nat.sqrt n
+  exact Ev fun n => (∑ j ∈ Finset.range (H n), (L (n+2*j))^2) ≤ (H n:ℝ) / l n) →
+(by
+  classical
+  let Ev (P : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → P n
+  let H (n : ℕ) := Nat.sqrt n
+  let l (n : ℕ) := Real.log n
+  let S (n : ℕ) := (Finset.Icc 3 (n-3)).filter fun x => x.Prime ∧ (n-x).Prime
+  let W (n : ℕ) := Finset.Ico 1 (H n)
+  let A (n j : ℕ) := (Finset.Icc 3 (n/2)).filter fun x => x.Prime ∧ (n+2*j-x).Prime
+  let rich (n j : ℕ) := (n:ℝ) ≤ 1000 * ((A n j).card:ℝ) * l n ^ 2
+  exact Ev fun n => (((W n).filter fun j => ¬ rich n j).card:ℝ) * l n ≤ 16 * (H n:ℝ))

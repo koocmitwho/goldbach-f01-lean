@@ -1,0 +1,6 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 11224 MiB, free virtual 21711 MiB, mode VerifyProof.
+Started lake PID 24256 in the limited process tree.
+MODULES Conjectures.Local.SpikeBridge
+DEFS ResearchSupport.Defs
+ACCEPTED (check): Conjectures.Local.SpikeBridge; axioms [propext, Classical.choice, Quot.sound]; kernel re-checked 60 constants of [ResearchSupport.Defs, Conjectures.Local.SpikeBridge]
+Exit 0, peak committed 9521.7 MiB, duration 25.98 s.

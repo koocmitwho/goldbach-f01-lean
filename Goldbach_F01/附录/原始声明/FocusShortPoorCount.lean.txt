@@ -1,0 +1,13 @@
+import Mathlib
+
+theorem Conjectures.Goldbach.FocusShortPoorCount : (by
+  classical
+  let Ev (P : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → P n
+  let H (n : ℕ) := Nat.sqrt n
+  let l (n : ℕ) := Real.log n
+  let S (n : ℕ) := (Finset.Icc 3 (n-3)).filter fun x => x.Prime ∧ (n-x).Prime
+  let W (n : ℕ) := Finset.Ico 1 (H n)
+  let A (n j : ℕ) := (Finset.Icc 3 (n/2)).filter fun x => x.Prime ∧ (n+2*j-x).Prime
+  let rich (n j : ℕ) := (n:ℝ) ≤ 1000 * ((A n j).card:ℝ) * l n ^ 2
+  exact Ev fun n => (((W n).filter fun j => ¬ rich n j).card:ℝ) * l n ≤ 16 * (H n:ℝ)) := by
+  sorry

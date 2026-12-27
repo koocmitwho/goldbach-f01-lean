@@ -1,0 +1,5 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 12988 MiB, free virtual 27657 MiB, mode Deps.
+Started lake PID 45980 in the limited process tree.
+Serial Lean. Direct supervisor PID 33100. All child processes are checked against the same job.
+Compiled 47 modules under primelog. Visited 242 / 242.
+Exit 0, peak committed 8785.8 MiB, duration 728.29 s.

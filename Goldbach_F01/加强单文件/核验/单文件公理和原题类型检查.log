@@ -1,0 +1,20 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 12986 MiB, free virtual 27715 MiB, mode Audit.
+Started tool PID 49184 in the limited process tree.
+Isolated single-file source: 424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e
+First in Lean search path: D:\Goldbach\20261226\main-desk\standalone\lib
+Isolated olean SHA-256: 5AED197FCFAB4441BA915AC75A0467AD8F1299726F089F4B397ADEA436850B41
+Started tool PID 21612 in the limited process tree.
+'GoldbachLocal.High.compare_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.High.divisor_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.High.grid_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.High.exception_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.High.all_fixed_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachLocal.High.stronger_F01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.FocusShortPoorCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Goldbach\20261226\main-desk\standalone\TensorAudit.lean:16:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit 0, peak committed 10920.9 MiB, duration 21.47 s.

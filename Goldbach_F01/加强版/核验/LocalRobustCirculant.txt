@@ -1,0 +1,9 @@
+by
+  classical
+  exact ∀ (H : ℕ) [NeZero H] (A : Finset (ZMod H)) (b q : ℕ)
+      (Z G : Matrix (ZMod H) (ZMod H) ℤ),
+    let E := ∑ e : ZMod H × ZMod H,
+      ((if e.2 - e.1 ∈ A then (2:ℤ)^b else 0) - Z e.1 e.2 -
+        2^(b+q+1)*G e.1 e.2).natAbs^2
+    let R := (Z.map (fun z => (z:ℚ))).rank
+    H*A.card ≤ R*(4*A.card^2) + 3*E ∧ (0 < A.card → 6*E ≤ H*A.card → H ≤ 8*R*A.card)

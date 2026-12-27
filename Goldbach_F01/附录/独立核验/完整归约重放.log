@@ -1,0 +1,6 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 11980 MiB, free virtual 25353 MiB, mode VerifyProof.
+Started lake PID 10984 in the limited process tree.
+MODULES Conjectures.Goldbach.AtgWheelAssembly Conjectures.Goldbach.AtgWheelTail Conjectures.Local.FocusFromPublished
+DEFS ResearchSupport.Defs
+ACCEPTED (check): Conjectures.Local.FocusFromPublished; axioms [propext, Classical.choice, Quot.sound]; kernel re-checked 135 constants of [ResearchSupport.Defs, Conjectures.Goldbach.AtgWheelAssembly, Conjectures.Goldbach.AtgWheelTail, Conjectures.Local.FocusFromPublished]
+Exit 0, peak committed 9530.3 MiB, duration 27.67 s.

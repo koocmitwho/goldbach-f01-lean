@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "module": "Conjectures.Goldbach.FocusShortPoorCount",
+  "task": "L-goldbach-focus-short-poor-count",
+  "frozen_statement_sha256": "8dfb4e5171db7d8d4a930a5b6615e48db7a73baa70a73cf89d329d256ea6a183",
+  "source_bytes": 124793,
+  "source_sha256": "424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e",
+  "isolated_object_sha256": "5aed197fcfab4441ba915ac75a0467ad8f1299726f089f4b397adea436850b41",
+  "original_object_sha256": "3ae44a1cf9a8366082097e46c867cfd39f78a732d738983d8b9215f5b58d4ea2",
+  "compile_exit": 0,
+  "compile_utc": "2026-12-27T01:08:39.875Z",
+  "axiom_check_exit": 0,
+  "axioms_passed": 7,
+  "replay_exit": 0,
+  "replay_utc": "2026-12-27T01:11:48.021Z",
+  "checked_community_modules": 67,
+  "grh_modules": 803,
+  "warning": "Unused S in the original frozen task statement",
+  "submission": false
+}

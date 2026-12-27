@@ -1,0 +1,27 @@
+by
+  classical
+  let Ev (pred : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → pred n
+  let win (n : ℕ) := Finset.range (Nat.sqrt n)
+  let G (f : ℕ → ℝ) (n : ℕ) := ∑ j ∈ win n, (f (n+2*j))^2
+  let A (f : ℕ → ℝ) (n : ℕ) := (win n).filter fun j => (1/16:ℝ) ≤ f (n+2*j)
+  let Short (f : ℕ → ℝ) := Ev fun n => G f n ≤ (n.sqrt:ℝ)/Real.log n
+  let C (f : ℕ → ℝ) := Ev fun n => G f n < (n.sqrt:ℝ)/1024 ∧
+    ((1/8:ℝ) < f n → n.sqrt ≤ 4 * (A f n).card)
+  let Rows (H : ℕ) (s : Finset ℕ) (i : ℕ) := s.image fun a => (i + a) % H
+  let Cheap (f : ℕ → ℝ) (n : ℕ) :=
+    ∃ (b q : ℕ) (M E : ℕ → ℕ → ℤ) (B : Finset ℕ), B ⊆ win n ∧
+      (∀ i ∈ win n, ∃ c : ℕ → ℤ, ∀ j ∈ win n,
+        (2 : ℤ)^(b+q+1) ∣ M i j - ∑ k ∈ B, c k * M k j) ∧
+      512 * (B.card : ℝ) ≤ Real.log n ∧
+      2 * (∑ j ∈ win n, ∑ i ∈ win n,
+        ((if j ∈ Rows n.sqrt (A f n) i then (2 : ℤ)^b else 0)
+          - M i j - 2^(b+q+1)*E i j).natAbs^2) ≤ n.sqrt
+  exact (∀ D : ℕ → ℝ, let f := fun m => max (0:ℝ) (-D m / (m:ℝ))
+         Short f →
+         (Ev fun n => G f n < (n.sqrt:ℝ)/1024) ∧
+         (C f ↔ Ev fun n => -(1/8:ℝ)*n ≤ D n) ∧
+         (C f ↔ Ev fun n => (1/8:ℝ) < f n → n.sqrt ≤ 4 * (A f n).card) ∧
+         (C f ↔ Ev fun n => (1/8:ℝ) < f n →
+           256*(n.sqrt:ℝ) ≤ ((A f n).card + (3:ℝ)) * Real.log n) ∧
+         (C f ↔ Ev fun n => (1/8:ℝ) < f n → Cheap f n)) ∧
+        ∃ f : ℕ → ℝ, (∀ m, 0 ≤ f m ∧ f m ≤ 1) ∧ Short f ∧ ¬ C f

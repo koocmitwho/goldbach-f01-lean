@@ -1,0 +1,38 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13646 MiB, free virtual 26860 MiB, mode Check.
+Started lake PID 42636 in the limited process tree.
+D:\Goldbach\20261226\main-desk\lean\Conjectures\Goldbach\FocusShortPoorCount.lean:353:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit 0, peak committed 11924.9 MiB, duration 28.44 s.
+
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 11602 MiB, free virtual 19882 MiB, mode Check.
+Started lake PID 46856 in the limited process tree.
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.AtgShortLossLogSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.AtgQuarterMixedSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.AtgOriginResidualSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.AtgResidualMajor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtgFocusPoor.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtgFocusPoor.fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtgFocusPoor.rich_of_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtgFocusPoor.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.FocusShortPoorCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Goldbach\20261226\main-desk\checks\F01-Audit.lean:20:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit 0, peak committed 11878.5 MiB, duration 23.83 s.
+
+Source and axiom audit passed.
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13478 MiB, free virtual 26574 MiB, mode Kernel.
+Started lake PID 15820 in the limited process tree.
+replaying Conjectures.Goldbach.FocusShortPoorCount
+Exit 0, peak committed 11776.4 MiB, duration 69.50 s.
+
+Single-module replay passed.

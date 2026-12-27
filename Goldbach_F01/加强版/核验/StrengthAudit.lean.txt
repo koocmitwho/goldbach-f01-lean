@@ -1,0 +1,35 @@
+import GoldbachLocal.AdaptiveActual
+import GoldbachLocal.HighActual
+import GoldbachLocal.ScalarTest
+
+#print axioms GoldbachLocal.bounded_short_parseval
+#print axioms GoldbachLocal.local_energy
+#print axioms GoldbachLocal.peel_layers
+#print axioms GoldbachLocal.short_from_data
+#print axioms GoldbachLocal.endpoint
+#print axioms GoldbachLocal.sqrt_power
+#print axioms GoldbachLocal.first_conjunct
+#print axioms GoldbachLocal.C_iff_B
+#print axioms GoldbachLocal.C_iff_rank
+#print axioms GoldbachLocal.Adaptive.rescaled_energy
+#print axioms GoldbachLocal.Adaptive.summed
+#print axioms GoldbachLocal.Adaptive.removed_area
+#print axioms GoldbachLocal.Adaptive.accurate_cut
+#print axioms GoldbachLocal.Adaptive.endpoint
+#print axioms GoldbachLocal.Adaptive.power_window
+#print axioms GoldbachLocal.signed_transfer
+#print axioms GoldbachLocal.quantitative_windows
+#print axioms GoldbachLocal.even_goldbach_consequence
+#print axioms GoldbachLocal.High.compare_moment
+#print axioms GoldbachLocal.High.divisor_moment
+#print axioms GoldbachLocal.High.grid_moment
+#print axioms GoldbachLocal.High.exceptional_from_data
+#print axioms GoldbachLocal.High.exception_count
+#print axioms GoldbachLocal.High.all_fixed_windows
+#print axioms GoldbachLocal.High.all_positive_runs
+#print axioms GoldbachLocal.High.all_rank_tests
+#print axioms GoldbachLocal.High.stronger_F01
+#print axioms GoldbachLocal.High.same_F01_by_tensor
+#print axioms GoldbachLocal.High.counts_do_not_force_propagation
+#print axioms Conjectures.Local.RobustCirculant
+#print axioms Conjectures.Local.SpikeBridge

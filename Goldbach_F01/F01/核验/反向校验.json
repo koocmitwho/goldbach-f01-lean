@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "entry": "lean/Conjectures/Goldbach/FocusShortPoorCount.lean",
+  "statement_sha256": "8dfb4e5171db7d8d4a930a5b6615e48db7a73baa70a73cf89d329d256ea6a183",
+  "solution_sha256": "6c1f0eb700ffb931443652161f89263eb989eacbd177bf10c436a6c7122ca239",
+  "bundle_sha256": "6c1f0eb700ffb931443652161f89263eb989eacbd177bf10c436a6c7122ca239",
+  "closure_sources": 871,
+  "registered_community": 68,
+  "GRH": 803,
+  "unmodified_input": "PASS",
+  "rejected_controls": {
+    "replace 16 by 17": "  - lean/Conjectures/Goldbach/FocusShortPoorCount.lean: theorem Conjectures.Goldbach.FocusShortPoorCount does not match the frozen statement for prove. Keep the declaration from prepare --kind prove and edit its proof.",
+    "include shift H": "  - lean/Conjectures/Goldbach/FocusShortPoorCount.lean: theorem Conjectures.Goldbach.FocusShortPoorCount does not match the frozen statement for prove. Keep the declaration from prepare --kind prove and edit its proof.",
+    "move n/2": "  - lean/Conjectures/Goldbach/FocusShortPoorCount.lean: theorem Conjectures.Goldbach.FocusShortPoorCount does not match the frozen statement for prove. Keep the declaration from prepare --kind prove and edit its proof.",
+    "insert unverified import": "  - lean/Conjectures/Goldbach/FocusShortPoorCount.lean:2: import 'Conjectures.Goldbach.NonexistentFocusModule' is not allowed",
+    "leave proof placeholder": "  - lean/Conjectures/Goldbach/FocusShortPoorCount.lean:358: forbidden token 'sorry'"
+  },
+  "online_operations": false
+}

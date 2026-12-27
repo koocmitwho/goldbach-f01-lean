@@ -1,0 +1,25 @@
+import Conjectures.Goldbach.FocusShortPoorCount
+
+#print axioms riemannHypothesis
+#print axioms LFunction_eq_zero_re
+#print axioms Conjectures.Goldbach.AtgShortLossLogSaving
+#print axioms Conjectures.Goldbach.AtgQuarterMixedSaving
+#print axioms Conjectures.Goldbach.AtgOriginResidualSaving
+#print axioms Conjectures.Goldbach.AtgResidualMajor
+#print axioms AtgFocusPoor.pointwise
+#print axioms AtgFocusPoor.fold
+#print axioms AtgFocusPoor.rich_of_weight
+#print axioms AtgFocusPoor.conclude
+#print axioms Conjectures.Goldbach.FocusShortPoorCount
+
+example : (by
+  classical
+  let Ev (P : ℕ → Prop) := ∃ n₀ : ℕ, 40003 ≤ n₀ ∧ ∀ n ≥ n₀, Even n → P n
+  let H (n : ℕ) := Nat.sqrt n
+  let l (n : ℕ) := Real.log n
+  let S (n : ℕ) := (Finset.Icc 3 (n-3)).filter fun x => x.Prime ∧ (n-x).Prime
+  let W (n : ℕ) := Finset.Ico 1 (H n)
+  let A (n j : ℕ) := (Finset.Icc 3 (n/2)).filter fun x => x.Prime ∧ (n+2*j-x).Prime
+  let rich (n j : ℕ) := (n:ℝ) ≤ 1000 * ((A n j).card:ℝ) * l n ^ 2
+  exact Ev fun n => (((W n).filter fun j => ¬ rich n j).card:ℝ) * l n ≤ 16 * (H n:ℝ)) := by
+  exact Conjectures.Goldbach.FocusShortPoorCount

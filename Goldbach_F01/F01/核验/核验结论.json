@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Local compilation, frozen goal elaboration, axiom audit, single-module kernel replay",
+  "desk": "goldbach",
+  "id": "L-goldbach-focus-short-poor-count",
+  "module": "Conjectures.Goldbach.FocusShortPoorCount",
+  "statement_sha256": "8dfb4e5171db7d8d4a930a5b6615e48db7a73baa70a73cf89d329d256ea6a183",
+  "solution_sha256": "6c1f0eb700ffb931443652161f89263eb989eacbd177bf10c436a6c7122ca239",
+  "compiled_sha256": "3ae44a1cf9a8366082097e46c867cfd39f78a732d738983d8b9215f5b58d4ea2",
+  "time_utc": "2026-12-26T18:59:57.020Z",
+  "command_status": 0,
+  "lean": "4.36.0",
+  "toolchain": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "verified_source_files": 871,
+  "grh": 803,
+  "community": 68,
+  "upstream_warnings": 1246,
+  "proof_warning": "Unused local S in the frozen statement, unchanged at line 353.",
+  "local_audit_frozen_example": true,
+  "requested_axiom_checks": 11,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "kernel_replay": "leanchecker --verbose Conjectures.Goldbach.FocusShortPoorCount",
+  "online_submission": false,
+  "initial_status": "open",
+  "final_public_status": "proved",
+  "public_status_update": "2026-12-26T09:13:49.000Z"
+}

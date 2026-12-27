@@ -1,0 +1,4 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 11582 MiB, free virtual 19928 MiB, mode Kernel.
+Started lake PID 50480 in the limited process tree.
+replaying Conjectures.Goldbach.GmUnsmoothPsiAp
+Exit 0, peak committed 13045.4 MiB, duration 334.39 s.

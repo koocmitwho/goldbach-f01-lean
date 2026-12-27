@@ -1,0 +1,40 @@
+{
+  "checked": 4,
+  "expected": 4,
+  "missing": [],
+  "unexpected": [],
+  "rows": [
+    {
+      "theorem": "Conjectures.Goldbach.OaiDec12B13AlgebraicindependentPiPrimelogs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "GoldbachLocal.LogSpectrum.verified_independence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "GoldbachLocal.LogSpectrum.all_rational_samples",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "GoldbachLocal.LogSpectrum.exact_rank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

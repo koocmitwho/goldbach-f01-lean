@@ -1,0 +1,12 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13151 MiB, free virtual 27818 MiB, mode Source.
+Started tool PID 41932 in the limited process tree.
+Isolated single-file source: 424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e
+First in Lean search path: D:\Goldbach\20261226\main-desk\standalone\lib
+Started tool PID 21656 in the limited process tree.
+D:\Goldbach\20261226\main-desk\standalone\lean\Conjectures\Goldbach\FocusShortPoorCount.lean:2737:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit 0, peak committed 11194.6 MiB, duration 35.93 s.

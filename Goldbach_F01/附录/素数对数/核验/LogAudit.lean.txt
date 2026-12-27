@@ -1,0 +1,6 @@
+import GoldbachLocal.LogEndpoint
+
+#print axioms Conjectures.Goldbach.OaiDec12B13AlgebraicindependentPiPrimelogs
+#print axioms GoldbachLocal.LogSpectrum.verified_independence
+#print axioms GoldbachLocal.LogSpectrum.all_rational_samples
+#print axioms GoldbachLocal.LogSpectrum.exact_rank

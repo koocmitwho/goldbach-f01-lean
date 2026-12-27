@@ -1,0 +1,16 @@
+{
+  "original": "3ae44a1cf9a8366082097e46c867cfd39f78a732d738983d8b9215f5b58d4ea2",
+  "isolated": "5aed197fcfab4441ba915ac75a0467ad8f1299726f089f4b397adea436850b41",
+  "primary": {
+    "len": 17044,
+    "sha": "6c1f0eb700ffb931443652161f89263eb989eacbd177bf10c436a6c7122ca239",
+    "exact": true,
+    "placeholders": []
+  },
+  "other": {
+    "len": 124793,
+    "sha": "424e03a1e5e89ba046fcb74023aa97f8e77c1f2d8b2f8f733da7db471eaabb1e",
+    "exact": true,
+    "placeholders": []
+  }
+}

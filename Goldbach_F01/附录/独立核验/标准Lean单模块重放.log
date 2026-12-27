@@ -1,0 +1,4 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13240 MiB, free virtual 21848 MiB, mode Kernel.
+Started lake PID 48468 in the limited process tree.
+replaying Conjectures.Local.FocusFromPublished
+Exit 0, peak committed 9049.9 MiB, duration 81.17 s.

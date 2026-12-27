@@ -1,0 +1,9 @@
+JobObject verified. Cap 14336 MiB, Lean check 12288 MiB, free physical 13621 MiB, free virtual 26807 MiB, mode Check.
+Started lake PID 48984 in the limited process tree.
+D:\Goldbach\20261226\main-desk\lean\GoldbachLocal\HighActual.lean:91:6: warning: Variable name `S` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _S
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit 0, peak committed 11917.6 MiB, duration 26.74 s.
